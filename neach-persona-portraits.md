@@ -35,7 +35,7 @@ I'm creating a series of six portrait illustrations of fictional people for a pr
 
 STYLE GUIDE
 - Medium: hand-cut stencil street art, as if spray-painted on a wall. 3 to 4 flat tonal layers (black, charcoal gray, light gray, white) with crisp cut edges, soft aerosol overspray around the edges, two or three small paint drips, and a light halftone dot texture in the midtones.
-- Color: black and white only, plus ONE accent element in bright leaf green (hex #8CC63E). The green covers less than 10% of the image. No other colors.
+- Color: black and white only, plus ONE accent element in bright leaf green. The green covers less than 10% of the image. No other colors.
 - Composition: square 1:1. Head and shoulders, centered, three-quarter view, eyes about one-third of the way down from the top. Leave generous empty space around the head so the image still works when cropped to a circle for a profile picture.
 - Background: plain off-white wheatpaste paper or pale weathered concrete, mostly empty, with at most one faint stenciled motif that I describe for each subject.
 - People: natural, real-person features and proportions. Not a fashion model, not a caricature. Warm, approachable, confident expression. Dignified and respectful.
@@ -219,9 +219,9 @@ Background motif: two faint stenciled, overlapping, empty speech-bubble shapes.
 
 ## Bio card layout suggestion
 
-- **Top left:** circular portrait. **Top right:** name (Swis721 Ex Bold or Arial Bold), title and the persona label in NEACH Green (#8CC63E).
+- **Top left:** circular portrait. **Top right:** name (Swis721 Ex Bold or Arial Bold), title and the persona label in NEACH Green.
 - **Hero line:** the quote in large type.
-- **Body:** About, Goals, Frustrations, What keeps them up at night, How they learn, How NEACH helps (Swis721 Light or Arial, NEACH dark gray #414042).
+- **Body:** About, Goals, Frustrations, What keeps them up at night, How they learn, How NEACH helps (Swis721 Light or Arial, NEACH dark gray).
 - **Accent strip:** "Words that get their attention" as small green tags.
 - **Footer:** *Fictional composite persona for internal planning.* · *Created with support from Claude; portrait generated with ChatGPT.* · © 2026 NEACH, www.neach.org
 
